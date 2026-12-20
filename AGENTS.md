@@ -110,7 +110,7 @@ tail -f ~/.local/share/opencode/log/*.log | grep -i mcp   # (opencode) log MCP
 - **Unico comando**: `bash test/run_tests.sh`. Controlla sintassi `ast.parse`
   di tutti i `.py`, esistenza del venv, handshake `initialize` + `tools/list`
   di `memory` (7 tool), `codebase` (8), `obsidian` (19). Baseline 2026-12-20:
-  `pass=11 fail=0`; sul Mac via ssh lo stesso (con percorsi macOS).
+  `pass=9 fail=0`; sul Mac via ssh lo stesso (con percorsi macOS).
 - **Fuori**: comportamento dei singoli tool (search, write, CRUD note) — si
   verificano con `mcp-call`; l'accesso vero all'app Obsidian richiede l'app aperta.
 - Prima di dichiarare finito un cambio: suite verde su **entrambe** le macchine
